@@ -1,10 +1,5 @@
-let num1 = [2, 3, 5, 8, 7, 9, 12, 4, 19];
-let num2 = [];
- num1.filter(function(value){
-   if(value % 2 === 0){
-      num2.push(value);
-   }
-   return num2;
-})
+let num1 = [1,2,3,4];
+let num2 = [5,6,7,8];
 
-console.log(num2);
+let num3 = [...num1, ...num2];
+console.log(num3);
